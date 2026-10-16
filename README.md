@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=alitan999&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F172546514%3Fv%3D4" alt="alitan999 hero visual" />
+
   
   <h3>Developer & Cybersecurity Enthusiast</h3>
   <p><i>«I like turning ideas into things that actually work.»</i></p>
