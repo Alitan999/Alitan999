@@ -29,12 +29,17 @@ Currently exploring the intersection between software development, cybersecurity
 ### 📊 Every day, in code
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Alitan999&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub stats de Alitan999" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alitan999&layout=compact&theme=dark&hide_border=true" alt="Lenguajes más usados por Alitan999" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alitan999&theme=dark&hide_border=true" alt="Racha de contribuciones de Alitan999" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alitan999&theme=github-dark&hide_border=true" alt="Gráfico de actividad de Alitan999" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Alitan999&theme=github_dark" alt="Estadísticas de GitHub de Alitan999" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Alitan999&theme=github_dark" alt="Repos por lenguaje de Alitan999" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Alitan999&theme=github_dark" alt="Lenguaje con más commits de Alitan999" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Alitan999&theme=github_dark&utcOffset=-6" alt="Hora más productiva de Alitan999" />
 </p>
 
 ---
