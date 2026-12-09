@@ -1,16 +1,14 @@
 <div align="center">
 
-# Alan Servin · Alitan999
+# Alitan999
 
 ### Developer & Cybersecurity Enthusiast
 
 *«I like turning ideas into things that actually work.»*
 
-📍 Tarandacuao, Guanajuato, México
-
 </div>
 
-I'm Alan Servin, a developer who enjoys building useful things, experimenting with technology, and understanding how things work under the hood.
+I'm Alan, a developer who enjoys building useful things, experimenting with technology, and understanding how things work under the hood.
 
 Currently exploring the intersection between software development, cybersecurity, cloud, networking and the Google developer ecosystem.
 
