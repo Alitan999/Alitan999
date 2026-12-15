@@ -1,84 +1,93 @@
+<img src="assets/hero.svg" alt="ASRV — Alan Servín · Ideas · Code · Reality" width="100%" />
+
 <div align="center">
 
-<img src="assets/asrv-logo.png" alt="ASRV" width="640" />
+### Desarrollo & Diseño — el que está detrás del código
 
-### IDEAS · CODE · REALITY
+Hola, soy **Alan Servín**. Creo sitios web y aplicaciones para negocios y proyectos personales: de una idea, a una web en vivo.
 
-I'm Alan. I build apps, websites and tools that actually get used — and I break things to understand how they work.
-
-[Portfolio](https://alitan999.github.io/portafolio/) · [Email](mailto:helloalitan.dev@gmail.com)
+[Portafolio](https://alitan999.github.io/portafolio/) · [WhatsApp](https://wa.me/524211100310) · [helloalitan.dev@gmail.com](mailto:helloalitan.dev@gmail.com)
 
 </div>
 
 ---
 
-## What I build
+## Apps
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/azkora.png" alt="AZKORA" width="120" />
+      <img src="assets/azkora.png" alt="AZKORA" width="110" />
       <h3>AZKORA</h3>
-      <p>Tourism app for Mexico (Android, Kotlin). Detects your location and recommends places within 15 km: what to do, where to eat, where to stay. MapLibre dark maps, live places, push notifications when you leave a municipality.</p>
+      <p>App de turismo para México (Android, Kotlin). Detecta tu ubicación y recomienda lugares a 15 km: qué hacer, dónde comer, dónde hospedarte. Mapas oscuros con MapLibre y lugares en vivo.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/kinetickpos.svg" alt="KinetickPos" width="120" />
+      <img src="assets/kinetickpos.svg" alt="KinetickPos" width="110" />
       <h3><a href="https://kinetickpos.web.app/">KinetickPos</a></h3>
-      <p>Point of sale for small stores, live and selling. Offline-first with automatic sync, supplier-ticket scanning straight into inventory, packages, roles and strict security rules.</p>
+      <p>Punto de venta para tiendas, en vivo y vendiendo. Funciona sin internet y sincroniza solo, escanea tickets de proveedor directo al inventario, paquetes, roles y reglas de seguridad estrictas.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/fitstridee.png" alt="FitStridee" width="220" />
+      <img src="assets/fitstridee.png" alt="FitStridee" width="200" />
       <h3><a href="https://alitan999.github.io/fitstridee-web/">FitStridee</a></h3>
-      <p>Free, offline-first gym routine app. 1,324 exercises in Spanish, full-body routines, push-up progression and a missed-days rule. Android APK + web.</p>
+      <p>App gratis de rutinas de gym, sin internet. 1,324 ejercicios en español, rutinas de cuerpo completo y progresión de flexiones. APK + web.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/quickprice.png" alt="Quick Price" width="120" />
+      <img src="assets/quickprice.png" alt="Quick Price" width="110" />
       <h3>Quick Price</h3>
-      <p>Hybrid inventory and price checker. Scan the barcode, see the price. Owners create a store, employees join with a code, everything syncs in real time.</p>
+      <p>Inventario y verificador de precios híbrido. Escaneas el código de barras y ves el precio. Los dueños crean su tienda, los empleados entran con un código y todo se sincroniza en tiempo real.</p>
     </td>
   </tr>
 </table>
 
-## Websites for local businesses
+## Webs para negocios
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/fourthcafe.jpg" alt="Fourth Café" width="100%" />
       <h3><a href="https://fourthcafe.lovable.app/">Fourth Café</a></h3>
-      <p>Coffee shop site and limited-edition campaign design.</p>
+      <p>Web de cafetería y diseño de campaña edición limitada.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>¿Tu negocio aquí?</h3>
+      <p>Tiendas, restaurantes y marcas: diseño y desarrollo a la medida, con la web en vivo y lista para vender.</p>
+      <p><a href="https://wa.me/524211100310">Pedir cotización por WhatsApp</a></p>
     </td>
   </tr>
 </table>
 
----
+## Mi camino
 
-## Also
+1. **Desarrollo independiente** — tiendas, restaurantes y marcas, diseño y desarrollo a la medida.
+2. **Quick Price** — mi propia aplicación Android y versión web.
+3. **AZKORA y KinetickPos** — apps propias, en vivo y con usuarios reales.
 
-- **SIN SEÑAL** — survival game in Pygame, built from scratch: wolves, crafting, fishing and saving.
-- **Open source** — first PR to [Kong/kong #15090](https://github.com/Kong/kong/pull/15090).
-- **Cybersecurity** — bug bounty practice, prompt-injection labs, TryHackMe and Hack The Box.
+## También
 
-## Tech I use
+- **SIN SEÑAL** — juego de supervivencia en Pygame, desde cero: lobos, crafteo, pesca y guardado.
+- **Open source** — contribuyo a proyectos que uso; cazo errores reales y mando PRs.
+- **Ciberseguridad** — aprendiendo bug bounty legal: laboratorios primero, reportes limpios después.
 
-Kotlin · JavaScript · TypeScript · Python · HTML/CSS · React · Tailwind CSS · Firebase · Node.js · MapLibre · Git
+## Comunidad
 
-## Learning
+Únete al [servidor de Discord de AZKORA](https://discord.gg/fmVHnw33gn): noticias de la app, pruebas beta, sugerencias y soporte de la comunidad.
 
-- Google Cloud: Analyze Sentiment with Natural Language API · Create Your First Gemini Enterprise Application · Monitoring in Google Cloud
-- Cisco: IT Essentials · Introduction to Cybersecurity · Introduction to Data Science · Introduction to IoT · Python Essentials 1
-- Huawei ICT Academy: HCIA-Security V4.0 (course completion)
+## Con qué trabajo
 
-Full badges with links on my [portfolio](https://alitan999.github.io/portafolio/).
+Kotlin · JavaScript · Python · Firebase · React · Tailwind CSS · MapLibre · Pygame
+
+## Aprendiendo
+
+Google Cloud · ciberseguridad · bug bounty · open source
 
 ---
 
 <div align="center">
 
-**Don't just use technology. Understand it.**
+© 2026 ASRV · Alan Servín · Desarrollo web · México
 
-[Portfolio](https://alitan999.github.io/portafolio/) · [helloalitan.dev@gmail.com](mailto:helloalitan.dev@gmail.com)
+[GitHub](https://github.com/Alitan999) · [Discord de AZKORA](https://discord.gg/fmVHnw33gn) · [WhatsApp](https://wa.me/524211100310) · [helloalitan.dev@gmail.com](mailto:helloalitan.dev@gmail.com)
 
 </div>
