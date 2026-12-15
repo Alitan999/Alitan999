@@ -21,7 +21,7 @@ Hi, I'm **Alan Servín**. I build websites and apps for businesses and personal 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/azkora.png" alt="AZKORA" width="170" />
+      <img src="assets/azkora.jpg" alt="AZKORA" width="170" />
       <h3>AZKORA</h3>
       <p>Tourism app for Mexico (Android, Kotlin). It detects your location and recommends places within 15 km: what to do, where to eat, where to stay. Dark MapLibre maps and live places.</p>
     </td>
