@@ -4,61 +4,81 @@
 
 **[About me](#about-me) · [Projects](#projects) · [Apps](#apps) · [Badges](#badges) · [Community](#community)**
 
-</div>
+### Development & Design — the one behind the code
 
-<img src="assets/hero.png" alt="ASRV — Alan Servín · Ideas · Code · Reality" width="100%" />
-
-<div align="center">
+Hi, I'm **Alan Servín**. I build websites and apps for businesses and personal projects: from an idea, to a live website.
 
 [Portfolio](https://alitan999.github.io/portafolio/) · [WhatsApp](https://wa.me/524211100310) · [helloalitan.dev@gmail.com](mailto:helloalitan.dev@gmail.com)
 
 </div>
 
+---
+
 ## About me
 
-Hi, I'm **Alan Servín** — ASRV · Web developer · Mexico.
-
-I build websites and apps for businesses and personal projects: from an idea, to a live website. Stores, restaurants and brands, with custom design and development.
+ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom design and development — from an idea, to a live website.
 
 **What I work with:** Kotlin · JavaScript · Python · Firebase · React · Tailwind CSS · MapLibre · Pygame
 
 **Learning:** Google Cloud · cybersecurity · bug bounty · open source
 
-<img src="assets/path.png" alt="My path" width="100%" />
+## Apps
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/azkora.jpg" alt="AZKORA" width="170" />
+      <h3>AZKORA</h3>
+      <p>Tourism app for Mexico (Android, Kotlin). It detects your location and recommends places within 15 km: what to do, where to eat, where to stay. Dark MapLibre maps and live places.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/kinetickpos.svg" alt="KinetickPos" width="170" />
+      <h3><a href="https://kinetickpos.web.app/">KinetickPos</a></h3>
+      <p>Point of sale for small stores, live and selling. Offline-first with automatic sync, supplier-ticket scanning straight into inventory, packages, roles and strict security rules.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/fitstridee.png" alt="FitStridee" width="280" />
+      <h3><a href="https://alitan999.github.io/fitstridee-web/">FitStridee</a></h3>
+      <p>Free, offline-first gym routine app. 1,324 exercises in Spanish, full-body routines and a push-up progression. Android APK + web.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/quickprice.png" alt="Quick Price" width="170" />
+      <h3>Quick Price</h3>
+      <p>Hybrid inventory and price checker. Scan the barcode, see the price. Owners create a store, employees join with a code, and everything syncs in real time.</p>
+    </td>
+  </tr>
+</table>
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/fourthcafe.jpg" alt="Fourth Café" width="100%" />
+      <h3><a href="https://fourthcafe.lovable.app/">Fourth Café</a></h3>
+      <p>Coffee shop website and limited-edition campaign design.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Your business here?</h3>
+      <p>Stores, restaurants and brands: custom design and development, live and ready to sell.</p>
+      <p><a href="https://wa.me/524211100310">Get a quote on WhatsApp</a></p>
+    </td>
+  </tr>
+</table>
+
+## My path
 
 1. **Independent development** — stores, restaurants and brands, custom design and development.
 2. **Quick Price** — my own Android app and web version.
 3. **AZKORA and KinetickPos** — my own apps, live with real users.
 
-## Projects
-
-<img src="assets/webs.png" alt="Websites for businesses" width="100%" />
-
-<a href="https://fourthcafe.lovable.app/"><img src="assets/fourth-card.png" alt="Fourth Café" width="100%" /></a>
-
-### Your business here?
-
-Stores, restaurants and brands: custom design and development, live and ready to sell. [Get a quote on WhatsApp](https://wa.me/524211100310)
+## Also
 
 - **SIN SEÑAL** — survival game in Pygame, built from scratch: wolves, crafting, fishing and saving.
 - **Open source** — I contribute to projects I use; I hunt real bugs and send PRs.
 - **Cybersecurity** — learning legal bug bounty: labs first, clean reports after.
-
-## Apps
-
-<img src="assets/apps.png" alt="Apps" width="100%" />
-
-<img src="assets/azkora-card.png" alt="AZKORA — Tourism app for Mexico" width="100%" />
-
-<a href="https://kinetickpos.web.app/"><img src="assets/kinetickpos.svg" alt="KinetickPos" width="120" /></a>
-
-### [KinetickPos](https://kinetickpos.web.app/)
-
-Point of sale for small stores, live and selling. Offline-first with automatic sync, supplier-ticket scanning straight into inventory, packages, roles and strict security rules.
-
-<a href="https://alitan999.github.io/fitstridee-web/"><img src="assets/fitstridee-card.png" alt="FitStridee — Free gym routine app" width="100%" /></a>
-
-<img src="assets/quickprice-card.png" alt="Quick Price — Inventory and price checker" width="100%" />
 
 ## Badges
 
