@@ -27,7 +27,7 @@ ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom des
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/azkora.jpg" alt="AZKORA" width="170" />
+      <img src="assets/azkora.png" alt="AZKORA" width="170" />
       <h3>AZKORA</h3>
       <p>Tourism app for Mexico (Android, Kotlin). It detects your location and recommends places within 15 km: what to do, where to eat, where to stay. Dark MapLibre maps and live places.</p>
     </td>
@@ -107,7 +107,7 @@ ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom des
 
 <div align="center">
 
-<a href="https://discord.gg/fmVHnw33gn"><img src="assets/azkora.jpg" alt="AZKORA Discord" width="220" /></a>
+<a href="https://discord.gg/fmVHnw33gn"><img src="assets/azkora.png" alt="AZKORA Discord" width="220" /></a>
 
 </div>
 
