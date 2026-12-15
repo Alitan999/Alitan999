@@ -47,7 +47,7 @@ I'm Alan. I build apps, websites and tools that actually get used — and I brea
   <tr>
     <td width="50%" valign="top">
       <img src="assets/fourthcafe.jpg" alt="Fourth Café" width="100%" />
-      <h3>Fourth Café</h3>
+      <h3><a href="https://fourthcafe.lovable.app/">Fourth Café</a></h3>
       <p>Coffee shop site and limited-edition campaign design.</p>
     </td>
   </tr>
