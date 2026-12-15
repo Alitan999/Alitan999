@@ -106,7 +106,7 @@ ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom des
 
 <div align="center">
 
-<a href="https://discord.gg/fmVHnw33gn"><img src="assets/azkora.png" alt="AZKORA Discord" width="220" /></a>
+<a href="https://discord.gg/fmVHnw33gn"><img src="assets/azkora-logo.png" alt="AZKORA Discord" width="320" /></a>
 
 </div>
 
