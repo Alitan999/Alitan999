@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+<rect width="1600" height="420" fill="#05080C"/>
+<g fill="#16202C">
+<circle cx="80" cy="60" r="3"/><circle cx="180" cy="60" r="3"/><circle cx="280" cy="60" r="3"/><circle cx="1320" cy="60" r="3"/><circle cx="1420" cy="60" r="3"/><circle cx="1520" cy="60" r="3"/>
+<circle cx="80" cy="360" r="3"/><circle cx="180" cy="360" r="3"/><circle cx="280" cy="360" r="3"/><circle cx="1320" cy="360" r="3"/><circle cx="1420" cy="360" r="3"/><circle cx="1520" cy="360" r="3"/>
+</g>
+<path d="M800 62 L872 196 L828 196 L800 138 L772 196 L728 196 Z" fill="#55C7F2"/>
+<path d="M742 214 Q800 238 858 214" stroke="#9BE7FF" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="800" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="bold" letter-spacing="14" fill="#EAF7FF">ASRV</text>
+<text x="800" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" letter-spacing="8" fill="#BBCCD7">ALAN SERVÍN</text>
+<text x="800" y="392" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" letter-spacing="5" fill="#9BE7FF">IDEAS · CODE · REALITY</text>
+<rect y="414" width="1600" height="6" fill="#55C7F2"/>
+</svg>
