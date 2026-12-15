@@ -62,9 +62,6 @@ Currently exploring the intersection between software development, cybersecurity
 * 💪 **FitStridee** — *Free offline-first gym routine app* — [fitstridee-web](https://alitan999.github.io/fitstridee-web/)
   1,324 exercises in Spanish, full-body routines, push-up progression and a missed-days rule. Android APK + web.
 
-* 🚗 **Diamond Detailing** — *Booking & loyalty app for a car detailing shop* — [diamond-detailing1.web.app](https://diamond-detailing1.web.app/)
-  Reservations with real accounts, loyalty card (stamps per service, free washes as rewards) and admin panel.
-
 * 🎮 **SIN SEÑAL** — *Survival game in Pygame* — [github.com/Alitan999/sin-senal](https://github.com/Alitan999/sin-senal)
   His own game for Hack Club Survive: wolves, crafting, fishing and saving, built from scratch.
 
