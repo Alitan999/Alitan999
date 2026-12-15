@@ -8,7 +8,7 @@
 
 Hi, I'm **Alan Servín**. I build websites and apps for businesses and personal projects: from an idea, to a live website.
 
-[Portfolio](https://alitan999.github.io/portafolio/) · [WhatsApp](https://wa.me/524211100310) · [helloalitan.dev@gmail.com](mailto:helloalitan.dev@gmail.com)
+[Portfolio](https://alitan999.github.io/portafolio/) · [helloalitan.dev@gmail.com](mailto:helloalitan.dev@gmail.com)
 
 </div>
 
@@ -63,7 +63,6 @@ ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom des
     <td width="50%" valign="top">
       <h3>Your business here?</h3>
       <p>Stores, restaurants and brands: custom design and development, live and ready to sell.</p>
-      <p><a href="https://wa.me/524211100310">Get a quote on WhatsApp</a></p>
     </td>
   </tr>
 </table>
@@ -119,6 +118,6 @@ Join the [AZKORA Discord server](https://discord.gg/fmVHnw33gn): app news, beta 
 
 © 2026 ASRV · Alan Servín · Web development · Mexico
 
-[GitHub](https://github.com/Alitan999) · [AZKORA Discord](https://discord.gg/fmVHnw33gn) · [WhatsApp](https://wa.me/524211100310) · [helloalitan.dev@gmail.com](mailto:helloalitan.dev@gmail.com)
+[GitHub](https://github.com/Alitan999) · [AZKORA Discord](https://discord.gg/fmVHnw33gn) · [helloalitan.dev@gmail.com](mailto:helloalitan.dev@gmail.com)
 
 </div>
