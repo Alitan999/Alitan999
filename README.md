@@ -105,6 +105,12 @@ ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom des
 
 ## Community
 
+<div align="center">
+
+<a href="https://discord.gg/fmVHnw33gn"><img src="assets/azkora.jpg" alt="AZKORA Discord" width="220" /></a>
+
+</div>
+
 Join the [AZKORA Discord server](https://discord.gg/fmVHnw33gn): app news, beta tests, suggestions and community support.
 
 ---
