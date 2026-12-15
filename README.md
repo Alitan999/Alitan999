@@ -29,26 +29,14 @@ I'm Alan. I build apps, websites and tools that actually get used — and I brea
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/diamond.png" alt="Diamond Detailing" width="120" />
-      <h3><a href="https://diamond-detailing1.web.app/">Diamond Detailing</a></h3>
-      <p>Booking and loyalty app for a car detailing shop: online reservations, VIP stamp card, QR scanner for the admin, and the same card in Google Wallet.</p>
-    </td>
-    <td width="50%" valign="top">
       <img src="assets/fitstridee.png" alt="FitStridee" width="220" />
       <h3><a href="https://alitan999.github.io/fitstridee-web/">FitStridee</a></h3>
       <p>Free, offline-first gym routine app. 1,324 exercises in Spanish, full-body routines, push-up progression and a missed-days rule. Android APK + web.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="assets/quickprice.png" alt="Quick Price" width="120" />
       <h3>Quick Price</h3>
       <p>Hybrid inventory and price checker. Scan the barcode, see the price. Owners create a store, employees join with a code, everything syncs in real time.</p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/obstore.png" alt="Ob Store" width="120" />
-      <h3><a href="https://obstore-alpha.vercel.app/">Ob Store</a></h3>
-      <p>Clothing store website built from the shop's real catalog and photos: products, prices, how to order and where to find them.</p>
     </td>
   </tr>
 </table>
@@ -57,11 +45,6 @@ I'm Alan. I build apps, websites and tools that actually get used — and I brea
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="assets/alquimia.jpg" alt="Alquimia Artesanal" width="100%" />
-      <h3><a href="https://alquimiamx.lovable.app/">Alquimia Artesanal</a></h3>
-      <p>Handmade candles: catalogs, wholesale prices, cart and SEO.</p>
-    </td>
     <td width="50%" valign="top">
       <img src="assets/fourthcafe.jpg" alt="Fourth Café" width="100%" />
       <h3>Fourth Café</h3>
