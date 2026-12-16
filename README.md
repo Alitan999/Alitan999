@@ -18,7 +18,19 @@ Hi, I'm **Alan Servín**. I build websites and apps for businesses and personal 
 
 ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom design and development — from an idea, to a live website.
 
-**What I work with:** Kotlin · JavaScript · Python · Firebase · React · Tailwind CSS · MapLibre · Pygame
+**What I work with:**
+
+<div align="center">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=kotlin,js,python,html,css" alt="Kotlin, JavaScript, Python, HTML and CSS" />
+
+**FRAMEWORKS & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,firebase,git,github,linux,androidstudio,vscode" alt="React, Tailwind CSS, Firebase, Git, GitHub, Linux, Android Studio and VS Code" />
+
+</div>
 
 **Learning:** Google Cloud · cybersecurity · bug bounty · open source
 
