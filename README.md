@@ -4,9 +4,9 @@
 
 **[About me](#about-me) · [Projects](#projects) · [Apps](#apps) · [Badges](#badges) · [Community](#community)**
 
-### Development & Design — the one behind the code
+### CEO & Founder — KinetickPos | Fidelia · ASRV
 
-Hi, I'm **Alan Servín**. I build websites and apps for businesses and personal projects: from an idea, to a live website.
+Hi, I'm **Alan Servín**, from Mexico. I build products in production for real businesses: point of sale, digital loyalty cards in Google Wallet, and websites that sell.
 
 [Portfolio](https://alitan999.github.io/portafolio/) · [helloalitan.dev@gmail.com](mailto:helloalitan.dev@gmail.com)
 
@@ -24,11 +24,11 @@ ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom des
 
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=kotlin,js,python,html,css" alt="Kotlin, JavaScript, Python, HTML and CSS" />
+<img src="https://skillicons.dev/icons?i=kotlin,ts,js,python,html,css" alt="Kotlin, TypeScript, JavaScript, Python, HTML and CSS" />
 
 **FRAMEWORKS & TOOLS**
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,firebase,git,github,linux,androidstudio,vscode" alt="React, Tailwind CSS, Firebase, Git, GitHub, Linux, Android Studio and VS Code" />
+<img src="https://skillicons.dev/icons?i=supabase,vercel,firebase,git,github,linux,androidstudio,vscode" alt="Supabase, Vercel, Firebase, Git, GitHub, Linux, Android Studio and VS Code" />
 
 </div>
 
@@ -51,9 +51,8 @@ ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom des
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/fitstridee.png" alt="FitStridee" width="280" />
-      <h3><a href="https://alitan999.github.io/fitstridee-web/">FitStridee</a></h3>
-      <p>Free, offline-first gym routine app. 1,324 exercises in Spanish, full-body routines and a push-up progression. Android APK + web.</p>
+      <h3><a href="https://fidelia-blond.vercel.app/">Fidelia</a></h3>
+      <p>Digital loyalty cards in Google Wallet — no app, no paper. QR sign-up, stamps with staff PIN, rewards, and proximity, birthday and promo notifications. In production with real businesses. <a href="https://www.instagram.com/fidelia.wallet/">@fidelia.wallet</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/quickprice.png" alt="Quick Price" width="170" />
@@ -69,12 +68,12 @@ ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom des
   <tr>
     <td width="50%" valign="top">
       <img src="assets/fourthcafe.jpg" alt="Fourth Café" width="100%" />
-      <h3><a href="https://fourthcafe.lovable.app/">Fourth Café</a></h3>
-      <p>Coffee shop website and limited-edition campaign design.</p>
+      <h3><a href="https://www.fourthcafe.net/">Fourth Café</a></h3>
+      <p>Coffee shop in production: table QR ordering, live menu the owner edits, order status on the customer's phone. Supabase + Vercel.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>Your business here?</h3>
-      <p>Stores, restaurants and brands: custom design and development, live and ready to sell.</p>
+      <h3><a href="https://casa-mia-menu.vercel.app/">Casa Mía</a></h3>
+      <p>Digital menu for a seafood restaurant: same identity as the printed menu, searchable dishes and prices, QR for the tables.</p>
     </td>
   </tr>
 </table>
@@ -83,12 +82,12 @@ ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom des
 
 1. **Independent development** — stores, restaurants and brands, custom design and development.
 2. **Quick Price** — my own Android app and web version.
-3. **AZKORA and KinetickPos** — my own apps, live with real users.
+3. **Fidelia, KinetickPos and AZKORA** — my own products, live with real businesses and users.
 
 ## Also
 
 - **SIN SEÑAL** — survival game in Pygame, built from scratch: wolves, crafting, fishing and saving.
-- **Open source** — I contribute to projects I use; I hunt real bugs and send PRs.
+- **Open source** — merged PRs in [unexport](https://github.com/Wa6m/unexport): [#34 Maps Timeline](https://github.com/Wa6m/unexport/pull/34) and [#35 Kindle](https://github.com/Wa6m/unexport/pull/35). I hunt real bugs and send clean PRs.
 - **Cybersecurity** — learning legal bug bounty: labs first, clean reports after.
 
 ## Badges
@@ -99,15 +98,9 @@ ASRV · Web developer · Mexico. Stores, restaurants and brands, with custom des
     <td width="50%" align="center"><a href="https://www.credly.com/badges/f8711998-c413-49a7-bcda-3870fc892319"><img src="https://images.credly.com/images/3c923d13-42da-4765-995d-59f3030e042a/linkedin_thumb_blob" alt="Create Your First Gemini Enterprise Application" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://www.credly.com/badges/79aa877a-9607-4cdb-940b-f96bdd296ab7"><img src="https://images.credly.com/images/5a9654e8-37e5-4043-8a94-eeb0f98a2a9c/linkedin_thumb_image.png" alt="Monitoring in Google Cloud" width="100%" /></a></td>
-    <td width="50%" align="center"><a href="https://www.credly.com/badges/0d5fad26-7ee1-4dcc-b153-873b806cbad1"><img src="https://images.credly.com/images/04e8034c-81f5-4f7f-ab23-e8b428c31ce9/linkedin_thumb_ITE.png" alt="IT Essentials" width="100%" /></a></td>
-  </tr>
-  <tr>
     <td width="50%" align="center"><a href="https://www.credly.com/badges/e7db8e69-c819-4ea5-b2e8-c6cdff21a7a2"><img src="https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/linkedin_thumb_I2CS__1_.png" alt="Introduction to Cybersecurity" width="100%" /></a></td>
-    <td width="50%" align="center"><a href="https://www.credly.com/badges/07c8c508-1f20-45c8-8c4a-5158eb4bb1ea"><img src="https://images.credly.com/images/b38a42e0-dc58-4ce2-b6c0-28d978e8aaad/linkedin_thumb_image.png" alt="Introduction to Data Science" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://www.credly.com/badges/dfbcdd4f-ce67-408e-8e4e-6dcffb82f61f"><img src="https://images.credly.com/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/linkedin_thumb_Intro2IoT.png" alt="Introduction to IoT" width="100%" /></a></td>
     <td width="50%" align="center"><a href="https://www.credly.com/badges/d30f1059-660c-4ec0-85e0-fc51bcbefc73"><img src="https://images.credly.com/images/68c0b94d-f6ac-40b1-a0e0-921439eb092e/linkedin_thumb_image.png" alt="Python Essentials 1" width="100%" /></a></td>
   </tr>
 </table>
